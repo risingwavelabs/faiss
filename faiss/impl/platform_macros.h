@@ -7,6 +7,8 @@
 
 #pragma once
 
+#include <cerrno>
+
 // basic int types and size_t
 #include <cstdint>
 #include <cstdio>
